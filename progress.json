@@ -1,7 +1,7 @@
 {
   "project": "https://pequalnp.com",
-  "status": "working",
-  "task": "L-meta-53527",
+  "status": "idle",
+  "task": null,
   "pending": [
     {
       "task": "L-meta-9134",
@@ -317,6 +317,29 @@
     }
   ],
   "events": [
+    {
+      "id": 1260,
+      "task": "L-meta-57703",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-28T23:05:42.000+00:00",
+      "pull": 61272
+    },
+    {
+      "id": 1259,
+      "task": "L-meta-57705",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-28T23:05:38.000+00:00",
+      "pull": 61223
+    },
+    {
+      "id": 1258,
+      "task": "L-meta-53527",
+      "phase": "failed",
+      "detail": "incomplete",
+      "at": "2026-11-28T23:07:02.841+00:00"
+    },
     {
       "id": 1257,
       "task": "L-meta-60379",
@@ -2240,5 +2263,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-28T23:02:10+00:00"
+  "updated_at": "2026-11-28T23:07:12+00:00"
 }
