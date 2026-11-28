@@ -54,9 +54,628 @@
     {
       "task": "L-meta-54940",
       "pull": 59562
+    },
+    {
+      "task": "L-meta-57567",
+      "pull": 60744
+    },
+    {
+      "task": "L-meta-55625",
+      "pull": 60779
+    },
+    {
+      "task": "L-meta-57373",
+      "pull": 60808
+    },
+    {
+      "task": "L-meta-57513",
+      "pull": 60814
+    },
+    {
+      "task": "L-meta-57676",
+      "pull": 60823
+    },
+    {
+      "task": "L-meta-57881",
+      "pull": 60891
+    },
+    {
+      "task": "L-meta-57933",
+      "pull": 60901
+    },
+    {
+      "task": "L-meta-57692",
+      "pull": 60909
+    },
+    {
+      "task": "L-meta-57867",
+      "pull": 60965
+    },
+    {
+      "task": "L-meta-57786",
+      "pull": 60992
+    },
+    {
+      "task": "L-meta-57726",
+      "pull": 61010
+    },
+    {
+      "task": "L-meta-57813",
+      "pull": 61047
+    },
+    {
+      "task": "L-meta-57827",
+      "pull": 61095
+    },
+    {
+      "task": "L-meta-57844",
+      "pull": 61106
+    },
+    {
+      "task": "L-meta-57880",
+      "pull": 61133
+    },
+    {
+      "task": "L-meta-57697",
+      "pull": 61196
+    },
+    {
+      "task": "L-meta-57438",
+      "pull": 61200
+    },
+    {
+      "task": "L-meta-57705",
+      "pull": 61223
+    },
+    {
+      "task": "L-meta-57703",
+      "pull": 61272
+    },
+    {
+      "task": "L-meta-57790",
+      "pull": 61327
+    },
+    {
+      "task": "L-meta-57430",
+      "pull": 61336
+    },
+    {
+      "task": "L-meta-57592",
+      "pull": 61397
+    },
+    {
+      "task": "L-meta-57724",
+      "pull": 61437
     }
   ],
   "events": [
+    {
+      "id": 941,
+      "task": "L-meta-57609",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:47:25.651+00:00",
+      "pull": 61463
+    },
+    {
+      "id": 940,
+      "task": "L-meta-57724",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:46:59.212+00:00",
+      "pull": 61437
+    },
+    {
+      "id": 939,
+      "task": "L-meta-57609",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:46:42.157+00:00",
+      "proof_commit": "0fe91fad88d68669c03351e34d48acffb03416bf",
+      "file": "lean/PEqualNP/Outside/L_meta_57609.lean"
+    },
+    {
+      "id": 938,
+      "task": "L-meta-57609",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:46:42.147+00:00"
+    },
+    {
+      "id": 937,
+      "task": "L-meta-57592",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:46:24.580+00:00",
+      "pull": 61397
+    },
+    {
+      "id": 936,
+      "task": "L-meta-57592",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:46:12.065+00:00",
+      "proof_commit": "ccb1b54937ccbcfdc9fb74cda1ed432efac45989",
+      "file": "lean/PEqualNP/Outside/L_meta_57592.lean"
+    },
+    {
+      "id": 935,
+      "task": "L-meta-57592",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:46:12.059+00:00"
+    },
+    {
+      "id": 934,
+      "task": "L-meta-57724",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:46:00.626+00:00",
+      "proof_commit": "1d1f26c4e66616811ed4d9df8ff923fa00930ee9",
+      "file": "lean/PEqualNP/Outside/L_meta_57724.lean"
+    },
+    {
+      "id": 933,
+      "task": "L-meta-57724",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:46:00.611+00:00"
+    },
+    {
+      "id": 932,
+      "task": "L-meta-57430",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:45:43.558+00:00",
+      "pull": 61336
+    },
+    {
+      "id": 931,
+      "task": "L-meta-57790",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:45:37.186+00:00",
+      "pull": 61327
+    },
+    {
+      "id": 930,
+      "task": "L-meta-57790",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:45:23.110+00:00",
+      "proof_commit": "189ceb382c2f26d3506c404985fb899c59225fda",
+      "file": "lean/PEqualNP/Outside/L_meta_57790.lean"
+    },
+    {
+      "id": 929,
+      "task": "L-meta-57790",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:45:23.105+00:00"
+    },
+    {
+      "id": 928,
+      "task": "L-meta-57430",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:45:10.018+00:00",
+      "proof_commit": "0e24ff21f04a31d3c5831be8648f5b3594d364bb",
+      "file": "lean/PEqualNP/Outside/L_meta_57430.lean"
+    },
+    {
+      "id": 927,
+      "task": "L-meta-57430",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:45:10.012+00:00"
+    },
+    {
+      "id": 926,
+      "task": "L-meta-57703",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:44:58.487+00:00",
+      "pull": 61272
+    },
+    {
+      "id": 925,
+      "task": "L-meta-57703",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:44:42.081+00:00",
+      "proof_commit": "c45a9ed6d3e69059d10f9a7bb1d292020f820466",
+      "file": "lean/PEqualNP/Outside/L_meta_57703.lean"
+    },
+    {
+      "id": 924,
+      "task": "L-meta-57703",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:44:42.077+00:00"
+    },
+    {
+      "id": 923,
+      "task": "L-meta-57705",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:44:18.824+00:00",
+      "pull": 61223
+    },
+    {
+      "id": 922,
+      "task": "L-meta-57438",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:44:02.733+00:00",
+      "pull": 61200
+    },
+    {
+      "id": 921,
+      "task": "L-meta-57697",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:44:00.518+00:00",
+      "pull": 61196
+    },
+    {
+      "id": 920,
+      "task": "L-meta-57697",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:43:49.438+00:00",
+      "proof_commit": "1370594a7a9a3ff11389e9c74afe16eed3e3148b",
+      "file": "lean/PEqualNP/Outside/L_meta_57697.lean"
+    },
+    {
+      "id": 919,
+      "task": "L-meta-57697",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:43:49.429+00:00"
+    },
+    {
+      "id": 918,
+      "task": "L-meta-57705",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:43:41.514+00:00",
+      "proof_commit": "87be82abf5d0985046730e9e1799875a77d974b8",
+      "file": "lean/PEqualNP/Outside/L_meta_57705.lean"
+    },
+    {
+      "id": 917,
+      "task": "L-meta-57705",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:43:41.501+00:00"
+    },
+    {
+      "id": 916,
+      "task": "L-meta-57438",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:43:30.470+00:00",
+      "proof_commit": "797095acd40f55c5e96e82d9a1c16eeb900e685d",
+      "file": "lean/PEqualNP/Outside/L_meta_57438.lean"
+    },
+    {
+      "id": 915,
+      "task": "L-meta-57438",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:43:30.398+00:00"
+    },
+    {
+      "id": 914,
+      "task": "L-meta-57880",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:43:21.830+00:00",
+      "pull": 61133
+    },
+    {
+      "id": 913,
+      "task": "L-meta-57880",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:43:09.698+00:00",
+      "proof_commit": "0bba3e080107437cfbbe42c83aa7f16b6ee26429",
+      "file": "lean/PEqualNP/Outside/L_meta_57880.lean"
+    },
+    {
+      "id": 912,
+      "task": "L-meta-57880",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:43:09.684+00:00"
+    },
+    {
+      "id": 911,
+      "task": "L-meta-57844",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:43:07.757+00:00",
+      "pull": 61106
+    },
+    {
+      "id": 910,
+      "task": "L-meta-57827",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:42:55.999+00:00",
+      "pull": 61095
+    },
+    {
+      "id": 909,
+      "task": "L-meta-57844",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:42:39.149+00:00",
+      "proof_commit": "693522fe063670d233ac32c49723f45a5a6f2ab9",
+      "file": "lean/PEqualNP/Outside/L_meta_57844.lean"
+    },
+    {
+      "id": 908,
+      "task": "L-meta-57844",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:42:39.143+00:00"
+    },
+    {
+      "id": 907,
+      "task": "L-meta-57813",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:42:23.548+00:00",
+      "pull": 61047
+    },
+    {
+      "id": 906,
+      "task": "L-meta-57827",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:42:22.693+00:00",
+      "proof_commit": "b56cee905b007df66623f1819dd958d2c8870af7",
+      "file": "lean/PEqualNP/Outside/L_meta_57827.lean"
+    },
+    {
+      "id": 905,
+      "task": "L-meta-57827",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:42:22.678+00:00"
+    },
+    {
+      "id": 904,
+      "task": "L-meta-57813",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:42:08.489+00:00",
+      "proof_commit": "ce43758125342d19e1a348c07b42256f8f4a2962",
+      "file": "lean/PEqualNP/Outside/L_meta_57813.lean"
+    },
+    {
+      "id": 903,
+      "task": "L-meta-57813",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:42:08.480+00:00"
+    },
+    {
+      "id": 902,
+      "task": "L-meta-57726",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:42:02.011+00:00",
+      "pull": 61010
+    },
+    {
+      "id": 901,
+      "task": "L-meta-57786",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:41:48.787+00:00",
+      "pull": 60992
+    },
+    {
+      "id": 900,
+      "task": "L-meta-57867",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:41:39.941+00:00",
+      "pull": 60965
+    },
+    {
+      "id": 899,
+      "task": "L-meta-8925",
+      "phase": "partial",
+      "detail": "witness",
+      "at": "2026-11-28T19:41:35.383+00:00"
+    },
+    {
+      "id": 898,
+      "task": "L-meta-57726",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:41:30.809+00:00",
+      "proof_commit": "3d845a38d9170fe7b356edd8673bb0e5726fa0bf",
+      "file": "lean/PEqualNP/Outside/L_meta_57726.lean"
+    },
+    {
+      "id": 897,
+      "task": "L-meta-57726",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:41:30.805+00:00"
+    },
+    {
+      "id": 896,
+      "task": "L-meta-57867",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:41:21.059+00:00",
+      "proof_commit": "841ce7c5886b9dd6530467462fb89437abae6663",
+      "file": "lean/PEqualNP/Outside/L_meta_57867.lean"
+    },
+    {
+      "id": 895,
+      "task": "L-meta-57867",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:41:21.042+00:00"
+    },
+    {
+      "id": 894,
+      "task": "L-meta-57786",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:41:18.896+00:00",
+      "proof_commit": "7229b9d240a2b5c2ffb7ce559a51b1079c51d099",
+      "file": "lean/PEqualNP/Outside/L_meta_57786.lean"
+    },
+    {
+      "id": 893,
+      "task": "L-meta-57786",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:41:18.885+00:00"
+    },
+    {
+      "id": 892,
+      "task": "L-meta-57692",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:40:56.174+00:00",
+      "pull": 60909
+    },
+    {
+      "id": 891,
+      "task": "L-meta-57933",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:40:54.332+00:00",
+      "pull": 60901
+    },
+    {
+      "id": 890,
+      "task": "L-meta-57881",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:40:46.624+00:00",
+      "pull": 60891
+    },
+    {
+      "id": 889,
+      "task": "L-meta-57933",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:40:39.212+00:00",
+      "proof_commit": "4207d11769c219be7abe2ac9e4b102d5601c943b",
+      "file": "lean/PEqualNP/Outside/L_meta_57933.lean"
+    },
+    {
+      "id": 888,
+      "task": "L-meta-57933",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:40:39.206+00:00"
+    },
+    {
+      "id": 887,
+      "task": "L-meta-57692",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:40:24.511+00:00",
+      "proof_commit": "8d511a7462946317ae3ab45003e41ac93745ee17",
+      "file": "lean/PEqualNP/Outside/L_meta_57692.lean"
+    },
+    {
+      "id": 886,
+      "task": "L-meta-57692",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:40:24.500+00:00"
+    },
+    {
+      "id": 885,
+      "task": "L-meta-57881",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:40:14.822+00:00",
+      "proof_commit": "6cc2917c7e35d525c742e7ed2ef0cca5f906b4af",
+      "file": "lean/PEqualNP/Outside/L_meta_57881.lean"
+    },
+    {
+      "id": 884,
+      "task": "L-meta-57881",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:40:14.785+00:00"
+    },
+    {
+      "id": 883,
+      "task": "L-meta-57676",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:40:07.093+00:00",
+      "pull": 60823
+    },
+    {
+      "id": 882,
+      "task": "L-meta-57676",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:39:50.002+00:00",
+      "proof_commit": "d96e9a3e42dfffe61140b09e0a862090a20ef699",
+      "file": "lean/PEqualNP/Outside/L_meta_57676.lean"
+    },
+    {
+      "id": 881,
+      "task": "L-meta-57676",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:39:49.983+00:00"
+    },
+    {
+      "id": 880,
+      "task": "L-meta-57513",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:39:49.453+00:00",
+      "pull": 60814
+    },
+    {
+      "id": 879,
+      "task": "L-meta-57373",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:39:45.018+00:00",
+      "pull": 60808
+    },
+    {
+      "id": 878,
+      "task": "L-meta-55625",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-28T19:39:21.250+00:00",
+      "pull": 60779
+    },
+    {
+      "id": 877,
+      "task": "L-meta-57513",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-28T19:39:13.765+00:00",
+      "proof_commit": "256e07c5f3e19d3b939280a70b1a2de555d1b3b5",
+      "file": "lean/PEqualNP/Outside/L_meta_57513.lean"
+    },
+    {
+      "id": 876,
+      "task": "L-meta-57513",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-28T19:39:13.759+00:00"
+    },
     {
       "id": 875,
       "task": "L-meta-55625",
@@ -673,6 +1292,153 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-57609",
+      "checked_at": "2026-11-28T19:46:42.142+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57609.lean",
+      "proof_commit": "0fe91fad88d68669c03351e34d48acffb03416bf"
+    },
+    {
+      "task": "L-meta-57592",
+      "checked_at": "2026-11-28T19:46:12.056+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57592.lean",
+      "proof_commit": "ccb1b54937ccbcfdc9fb74cda1ed432efac45989"
+    },
+    {
+      "task": "L-meta-57724",
+      "checked_at": "2026-11-28T19:46:00.607+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57724.lean",
+      "proof_commit": "1d1f26c4e66616811ed4d9df8ff923fa00930ee9"
+    },
+    {
+      "task": "L-meta-57790",
+      "checked_at": "2026-11-28T19:45:23.103+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57790.lean",
+      "proof_commit": "189ceb382c2f26d3506c404985fb899c59225fda"
+    },
+    {
+      "task": "L-meta-57430",
+      "checked_at": "2026-11-28T19:45:10.010+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57430.lean",
+      "proof_commit": "0e24ff21f04a31d3c5831be8648f5b3594d364bb"
+    },
+    {
+      "task": "L-meta-57703",
+      "checked_at": "2026-11-28T19:44:42.075+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57703.lean",
+      "proof_commit": "c45a9ed6d3e69059d10f9a7bb1d292020f820466"
+    },
+    {
+      "task": "L-meta-57697",
+      "checked_at": "2026-11-28T19:43:49.425+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57697.lean",
+      "proof_commit": "1370594a7a9a3ff11389e9c74afe16eed3e3148b"
+    },
+    {
+      "task": "L-meta-57705",
+      "checked_at": "2026-11-28T19:43:41.497+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57705.lean",
+      "proof_commit": "87be82abf5d0985046730e9e1799875a77d974b8"
+    },
+    {
+      "task": "L-meta-57438",
+      "checked_at": "2026-11-28T19:43:30.351+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57438.lean",
+      "proof_commit": "797095acd40f55c5e96e82d9a1c16eeb900e685d"
+    },
+    {
+      "task": "L-meta-57880",
+      "checked_at": "2026-11-28T19:43:09.677+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57880.lean",
+      "proof_commit": "0bba3e080107437cfbbe42c83aa7f16b6ee26429"
+    },
+    {
+      "task": "L-meta-57844",
+      "checked_at": "2026-11-28T19:42:39.140+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57844.lean",
+      "proof_commit": "693522fe063670d233ac32c49723f45a5a6f2ab9"
+    },
+    {
+      "task": "L-meta-57827",
+      "checked_at": "2026-11-28T19:42:22.674+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57827.lean",
+      "proof_commit": "b56cee905b007df66623f1819dd958d2c8870af7"
+    },
+    {
+      "task": "L-meta-57813",
+      "checked_at": "2026-11-28T19:42:08.477+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57813.lean",
+      "proof_commit": "ce43758125342d19e1a348c07b42256f8f4a2962"
+    },
+    {
+      "task": "L-meta-57726",
+      "checked_at": "2026-11-28T19:41:30.802+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57726.lean",
+      "proof_commit": "3d845a38d9170fe7b356edd8673bb0e5726fa0bf"
+    },
+    {
+      "task": "L-meta-57867",
+      "checked_at": "2026-11-28T19:41:21.027+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57867.lean",
+      "proof_commit": "841ce7c5886b9dd6530467462fb89437abae6663"
+    },
+    {
+      "task": "L-meta-57786",
+      "checked_at": "2026-11-28T19:41:18.875+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57786.lean",
+      "proof_commit": "7229b9d240a2b5c2ffb7ce559a51b1079c51d099"
+    },
+    {
+      "task": "L-meta-57933",
+      "checked_at": "2026-11-28T19:40:39.204+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57933.lean",
+      "proof_commit": "4207d11769c219be7abe2ac9e4b102d5601c943b"
+    },
+    {
+      "task": "L-meta-57692",
+      "checked_at": "2026-11-28T19:40:24.496+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57692.lean",
+      "proof_commit": "8d511a7462946317ae3ab45003e41ac93745ee17"
+    },
+    {
+      "task": "L-meta-57881",
+      "checked_at": "2026-11-28T19:40:14.773+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57881.lean",
+      "proof_commit": "6cc2917c7e35d525c742e7ed2ef0cca5f906b4af"
+    },
+    {
+      "task": "L-meta-57676",
+      "checked_at": "2026-11-28T19:39:49.978+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57676.lean",
+      "proof_commit": "d96e9a3e42dfffe61140b09e0a862090a20ef699"
+    },
+    {
+      "task": "L-meta-57513",
+      "checked_at": "2026-11-28T19:39:13.756+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_57513.lean",
+      "proof_commit": "256e07c5f3e19d3b939280a70b1a2de555d1b3b5"
+    },
     {
       "task": "L-meta-55625",
       "checked_at": "2026-11-28T19:39:01.697+00:00",
@@ -1931,155 +2697,6 @@
       "kind": "check",
       "file": "lean/PEqualNP/Outside/L_meta_27479.lean",
       "proof_commit": "b6942cb1474021183f9aa5d80ff6f1316757229b"
-    },
-    {
-      "task": "L-meta-28638",
-      "checked_at": "2026-11-27T17:01:29.910+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_28638.lean",
-      "proof_commit": "19d775c1c734a2bd8c1d6dbe7da2df1cc49d5ad3"
-    },
-    {
-      "task": "L-meta-26458",
-      "checked_at": "2026-11-27T16:59:49.755+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26458.lean",
-      "proof_commit": "8bfeba464dc0f39261c6a1e7fe5e90150efdb8b4"
-    },
-    {
-      "task": "L-meta-29138",
-      "checked_at": "2026-11-27T16:58:11.730+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_29138.lean",
-      "proof_commit": "1ede345d40897d0d336fdc12ea7c0f251543c9ca"
-    },
-    {
-      "task": "L-meta-29570",
-      "checked_at": "2026-11-27T16:56:25.824+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_29570.lean",
-      "proof_commit": "bf833e7a6d6e8d96304187cb69b2b62707887e92"
-    },
-    {
-      "task": "L-meta-9134",
-      "checked_at": "2026-11-27T16:55:00.323+00:00",
-      "kind": "reduce",
-      "file": "lean/PEqualNP/Outside/R_meta_9134_766.lean",
-      "proof_commit": "9865959c2a8ea9fb1a6a192ace55ab2c80e0ebce"
-    },
-    {
-      "task": "L-meta-26783",
-      "checked_at": "2026-11-27T16:53:11.632+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26783.lean",
-      "proof_commit": "7c9a1bc1eb701060d87bcc5507555e073ed27a63"
-    },
-    {
-      "task": "L-meta-26757",
-      "checked_at": "2026-11-27T16:51:46.859+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26757.lean",
-      "proof_commit": "63aaed8d07eeb205b925df43107226ab814bc9de"
-    },
-    {
-      "task": "L-meta-26490",
-      "checked_at": "2026-11-27T16:51:43.056+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26490.lean",
-      "proof_commit": "ca4774f4b5b080b11f94dc6a7c39469eade24fc2"
-    },
-    {
-      "task": "L-meta-26488",
-      "checked_at": "2026-11-27T16:50:01.595+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26488.lean",
-      "proof_commit": "37876efdcf60135cc8e44ad76e71fd75dc4a8f4e"
-    },
-    {
-      "task": "L-meta-26753",
-      "checked_at": "2026-11-27T16:48:47.792+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26753.lean",
-      "proof_commit": "34c3fc0c384cc6450add891db931535f20864adc"
-    },
-    {
-      "task": "L-meta-26462",
-      "checked_at": "2026-11-27T16:48:09.040+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26462.lean",
-      "proof_commit": "922e1c19e1411911508f942df02307f6b41680ec"
-    },
-    {
-      "task": "L-meta-26777",
-      "checked_at": "2026-11-27T16:47:43.517+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26777.lean",
-      "proof_commit": "7fd97acb3724ba57c0a2384ab03e3217840ea584"
-    },
-    {
-      "task": "L-meta-26801",
-      "checked_at": "2026-11-27T16:46:50.121+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26801.lean",
-      "proof_commit": "9eaba1b9686b810f3388dfb76f35062e7e0d0ce2"
-    },
-    {
-      "task": "L-meta-26464",
-      "checked_at": "2026-11-27T16:43:04.100+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26464.lean",
-      "proof_commit": "013b0345d95374a382f21ff9d733a06fab39d355"
-    },
-    {
-      "task": "L-meta-26785",
-      "checked_at": "2026-11-27T16:42:05.490+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26785.lean",
-      "submission_blocked": "pr_open",
-      "proof_commit": "f4933af4c0b6957f91b040d17ac39ca97833f618"
-    },
-    {
-      "task": "L-meta-26789",
-      "checked_at": "2026-11-27T16:42:00.520+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26789.lean",
-      "proof_commit": "c4275b4cf0c66bf58946507ad51317efbb11361c"
-    },
-    {
-      "task": "L-meta-26761",
-      "checked_at": "2026-11-27T16:41:32.243+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_26761.lean",
-      "submission_blocked": "pr_open",
-      "proof_commit": "0fe7b4454b0fca5d0148a0713c1bb63db1cd9ca3"
-    },
-    {
-      "task": "L-meta-16949",
-      "checked_at": "2026-11-25T20:42:24.927+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_16949.lean",
-      "proof_commit": "4cc0da30e39a3095e397bad23a57edccb588f0f5"
-    },
-    {
-      "task": "L-meta-16843",
-      "checked_at": "2026-11-25T20:38:21.551+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_16843.lean",
-      "proof_commit": "c525ce8c3d6f98bef49f6d601357d33264766e7d"
-    },
-    {
-      "task": "L-meta-16829",
-      "checked_at": "2026-11-25T20:36:39.543+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_16829.lean",
-      "proof_commit": "b820a36d4c929281ede96dba0468245675c454ea"
-    },
-    {
-      "task": "L-meta-16901",
-      "checked_at": "2026-11-25T20:35:05.412+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_16901.lean",
-      "proof_commit": "4b93440efda2cee593e8689c12e4e8faa5b42d9d"
     }
   ],
   "event_pages": [
@@ -2101,5 +2718,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-28T19:39:17+00:00"
+  "updated_at": "2026-11-28T19:50:36+00:00"
 }
