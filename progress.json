@@ -26,6 +26,14 @@
   ],
   "events": [
     {
+      "id": 1344,
+      "task": "L-meta-17211",
+      "phase": "submitted",
+      "detail": "reduction",
+      "at": "2026-11-29T03:07:37.191+00:00",
+      "pull": 66043
+    },
+    {
       "id": 1343,
       "task": "L-meta-17211",
       "phase": "verified",
@@ -2627,6 +2635,6 @@
       "commit": "eb7c3787e3aab7ed2be0462575392b0ec2c8af3d"
     }
   ],
-  "ready_at": null,
-  "updated_at": "2026-11-29T03:07:35+00:00"
+  "ready_at": "2026-11-29T03:08:05+00:00",
+  "updated_at": "2026-11-29T03:08:05+00:00"
 }
