@@ -1,6 +1,6 @@
 {
   "project": "https://pequalnp.com",
-  "status": "working",
+  "status": "checking",
   "task": "L-meta-17211",
   "pending": [
     {
@@ -233,6 +233,13 @@
     }
   ],
   "events": [
+    {
+      "id": 1280,
+      "task": "L-meta-17211",
+      "phase": "checking",
+      "detail": "reduction",
+      "at": "2026-11-29T00:09:56.093+00:00"
+    },
     {
       "id": 1279,
       "task": "L-meta-60431",
@@ -2328,5 +2335,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T00:09:55+00:00"
+  "updated_at": "2026-11-29T00:10:42+00:00"
 }
