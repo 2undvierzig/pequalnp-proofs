@@ -42,9 +42,21 @@
     {
       "task": "L-meta-60658",
       "pull": 64954
+    },
+    {
+      "task": "L-meta-17211",
+      "pull": 65666
     }
   ],
   "events": [
+    {
+      "id": 1339,
+      "task": "L-meta-17211",
+      "phase": "submitted",
+      "detail": "reduction",
+      "at": "2026-11-29T02:21:25.159+00:00",
+      "pull": 65666
+    },
     {
       "id": 1338,
       "task": "L-meta-17211",
@@ -2608,6 +2620,6 @@
       "commit": "eb7c3787e3aab7ed2be0462575392b0ec2c8af3d"
     }
   ],
-  "ready_at": null,
-  "updated_at": "2026-11-29T02:21:24+00:00"
+  "ready_at": "2026-11-29T02:21:53+00:00",
+  "updated_at": "2026-11-29T02:21:53+00:00"
 }
