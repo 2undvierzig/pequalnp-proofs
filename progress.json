@@ -94,9 +94,33 @@
     {
       "task": "L-meta-83359",
       "pull": 84268
+    },
+    {
+      "task": "L-meta-83189",
+      "pull": 84286
+    },
+    {
+      "task": "L-meta-81675",
+      "pull": 84291
     }
   ],
   "events": [
+    {
+      "id": 1432,
+      "task": "L-meta-81675",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-29T21:51:31.102+00:00",
+      "pull": 84291
+    },
+    {
+      "id": 1431,
+      "task": "L-meta-83189",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-29T21:51:21.936+00:00",
+      "pull": 84286
+    },
     {
       "id": 1430,
       "task": "L-meta-81675",
@@ -1808,5 +1832,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T21:51:17+00:00"
+  "updated_at": "2026-11-29T21:51:58+00:00"
 }
