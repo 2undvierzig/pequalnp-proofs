@@ -4,16 +4,8 @@
   "task": "L-meta-52445",
   "pending": [
     {
-      "task": "L-meta-9134",
-      "pull": 40449
-    },
-    {
       "task": "L-meta-18133",
       "pull": 45180
-    },
-    {
-      "task": "L-meta-8925",
-      "pull": 63740
     },
     {
       "task": "L-meta-60555",
@@ -2748,5 +2740,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T12:39:45+00:00"
+  "updated_at": "2026-11-29T13:08:13+00:00"
 }
