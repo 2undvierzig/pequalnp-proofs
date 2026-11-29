@@ -36,20 +36,12 @@
       "pull": 63247
     },
     {
-      "task": "L-meta-59249",
-      "pull": 63306
-    },
-    {
       "task": "L-meta-59246",
       "pull": 63352
     },
     {
       "task": "L-meta-59244",
       "pull": 63394
-    },
-    {
-      "task": "L-meta-59245",
-      "pull": 63440
     },
     {
       "task": "L-meta-59192",
@@ -88,10 +80,6 @@
       "pull": 63597
     },
     {
-      "task": "L-meta-58967",
-      "pull": 63600
-    },
-    {
       "task": "L-meta-58970",
       "pull": 63603
     },
@@ -106,10 +94,6 @@
     {
       "task": "L-meta-58931",
       "pull": 63643
-    },
-    {
-      "task": "L-meta-58887",
-      "pull": 63666
     },
     {
       "task": "L-meta-58878",
@@ -245,6 +229,22 @@
     }
   ],
   "events": [
+    {
+      "id": 1324,
+      "task": "L-meta-60857",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-29T00:49:14.632+00:00",
+      "proof_commit": "e78326ccedde352757ae645f6710206b93a87708",
+      "file": "lean/PEqualNP/Outside/L_meta_60857.lean"
+    },
+    {
+      "id": 1323,
+      "task": "L-meta-60857",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-29T00:49:14.579+00:00"
+    },
     {
       "id": 1322,
       "task": "L-meta-60682",
@@ -1248,6 +1248,13 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-60857",
+      "checked_at": "2026-11-29T00:49:14.574+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_60857.lean",
+      "proof_commit": "e78326ccedde352757ae645f6710206b93a87708"
+    },
     {
       "task": "L-meta-60682",
       "checked_at": "2026-11-29T00:43:18.005+00:00",
@@ -2645,13 +2652,6 @@
       "kind": "check",
       "file": "lean/PEqualNP/Outside/L_meta_38741.lean",
       "proof_commit": "1136a40da186d19734a574e6c326455bc8a03ce1"
-    },
-    {
-      "task": "L-meta-38737",
-      "checked_at": "2026-11-28T02:14:47.766+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_38737.lean",
-      "proof_commit": "6d95b53713168b73d85c2e2817a1c5be9fe8626b"
     }
   ],
   "event_pages": [
@@ -2681,5 +2681,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T00:44:31+00:00"
+  "updated_at": "2026-11-29T00:49:48+00:00"
 }
