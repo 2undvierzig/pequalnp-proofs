@@ -1,7 +1,7 @@
 {
   "project": "https://pequalnp.com",
-  "status": "working",
-  "task": "L-meta-17211",
+  "status": "idle",
+  "task": null,
   "pending": [
     {
       "task": "L-meta-9134",
@@ -40,15 +40,20 @@
       "pull": 64816
     },
     {
-      "task": "L-meta-60575",
-      "pull": 64854
-    },
-    {
       "task": "L-meta-60658",
       "pull": 64954
     }
   ],
   "events": [
+    {
+      "id": 1338,
+      "task": "L-meta-17211",
+      "phase": "verified",
+      "detail": "reduction",
+      "at": "2026-11-29T02:21:12.997+00:00",
+      "proof_commit": "78d776ac8873b671d5404ee22531e18fb7144343",
+      "file": "lean/PEqualNP/Outside/R_meta_17211_428.lean"
+    },
     {
       "id": 1337,
       "task": "L-meta-60874",
@@ -1171,6 +1176,13 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-17211",
+      "checked_at": "2026-11-29T02:21:12.993+00:00",
+      "kind": "reduce",
+      "file": "lean/PEqualNP/Outside/R_meta_17211_428.lean",
+      "proof_commit": "78d776ac8873b671d5404ee22531e18fb7144343"
+    },
     {
       "task": "L-meta-60874",
       "checked_at": "2026-11-29T00:58:54.794+00:00",
@@ -2568,13 +2580,6 @@
       "kind": "check",
       "file": "lean/PEqualNP/Outside/L_meta_38209.lean",
       "proof_commit": "40b0866a31329d5fc51e8f60daa2d2438a6d21c9"
-    },
-    {
-      "task": "L-meta-38887",
-      "checked_at": "2026-11-28T02:15:44.177+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_38887.lean",
-      "proof_commit": "632fa87f3f21daf8c12109b0277786f68e9c7cc4"
     }
   ],
   "event_pages": [
@@ -2604,5 +2609,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T02:19:02+00:00"
+  "updated_at": "2026-11-29T02:21:24+00:00"
 }
