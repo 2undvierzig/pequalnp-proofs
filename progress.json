@@ -12,14 +12,6 @@
       "pull": 45180
     },
     {
-      "task": "L-meta-55613",
-      "pull": 61610
-    },
-    {
-      "task": "L-meta-56313",
-      "pull": 61711
-    },
-    {
       "task": "L-meta-57981",
       "pull": 61814
     },
@@ -34,10 +26,6 @@
     {
       "task": "L-meta-59251",
       "pull": 63247
-    },
-    {
-      "task": "L-meta-59246",
-      "pull": 63352
     },
     {
       "task": "L-meta-59244",
@@ -66,10 +54,6 @@
     {
       "task": "L-meta-59129",
       "pull": 63552
-    },
-    {
-      "task": "L-meta-59058",
-      "pull": 63574
     },
     {
       "task": "L-meta-58976",
@@ -233,6 +217,22 @@
     }
   ],
   "events": [
+    {
+      "id": 1327,
+      "task": "L-meta-60874",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-29T00:58:54.821+00:00",
+      "proof_commit": "969218b94505c48fdccdb1bc4c30405b13416e84",
+      "file": "lean/PEqualNP/Outside/L_meta_60874.lean"
+    },
+    {
+      "id": 1326,
+      "task": "L-meta-60874",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-29T00:58:54.803+00:00"
+    },
     {
       "id": 1325,
       "task": "L-meta-60857",
@@ -1260,6 +1260,13 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-60874",
+      "checked_at": "2026-11-29T00:58:54.794+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_60874.lean",
+      "proof_commit": "969218b94505c48fdccdb1bc4c30405b13416e84"
+    },
     {
       "task": "L-meta-60857",
       "checked_at": "2026-11-29T00:49:14.574+00:00",
@@ -2657,13 +2664,6 @@
       "kind": "check",
       "file": "lean/PEqualNP/Outside/L_meta_38887.lean",
       "proof_commit": "632fa87f3f21daf8c12109b0277786f68e9c7cc4"
-    },
-    {
-      "task": "L-meta-38741",
-      "checked_at": "2026-11-28T02:15:16.209+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_38741.lean",
-      "proof_commit": "1136a40da186d19734a574e6c326455bc8a03ce1"
     }
   ],
   "event_pages": [
@@ -2693,5 +2693,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T00:50:28+00:00"
+  "updated_at": "2026-11-29T00:59:22+00:00"
 }
