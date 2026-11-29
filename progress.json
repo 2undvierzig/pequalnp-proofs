@@ -226,9 +226,21 @@
     {
       "task": "L-meta-60556",
       "pull": 64794
+    },
+    {
+      "task": "L-meta-17211",
+      "pull": 64816
     }
   ],
   "events": [
+    {
+      "id": 1293,
+      "task": "L-meta-17211",
+      "phase": "submitted",
+      "detail": "reduction",
+      "at": "2026-11-29T00:23:26.061+00:00",
+      "pull": 64816
+    },
     {
       "id": 1292,
       "task": "L-meta-17211",
@@ -2426,5 +2438,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T00:23:22+00:00"
+  "updated_at": "2026-11-29T00:24:01+00:00"
 }
