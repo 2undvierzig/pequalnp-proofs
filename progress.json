@@ -126,9 +126,49 @@
     {
       "task": "L-meta-84983",
       "pull": 85515
+    },
+    {
+      "task": "L-meta-85131",
+      "pull": 85624
+    },
+    {
+      "task": "L-meta-86993",
+      "pull": 85648
     }
   ],
   "events": [
+    {
+      "id": 1457,
+      "task": "L-meta-86993",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-29T23:02:37.389+00:00",
+      "pull": 85648
+    },
+    {
+      "id": 1456,
+      "task": "L-meta-86993",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-29T23:02:00.787+00:00",
+      "proof_commit": "ee6409378deb0c1cdd850e1f4a46015e7dceac7a",
+      "file": "lean/PEqualNP/Outside/L_meta_86993.lean"
+    },
+    {
+      "id": 1455,
+      "task": "L-meta-86993",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-29T23:02:00.776+00:00"
+    },
+    {
+      "id": 1454,
+      "task": "L-meta-85131",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-29T23:01:59.858+00:00",
+      "pull": 85624
+    },
     {
       "id": 1453,
       "task": "L-meta-85131",
@@ -587,6 +627,13 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-86993",
+      "checked_at": "2026-11-29T23:02:00.773+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_86993.lean",
+      "proof_commit": "ee6409378deb0c1cdd850e1f4a46015e7dceac7a"
+    },
     {
       "task": "L-meta-85131",
       "checked_at": "2026-11-29T23:01:43.907+00:00",
@@ -1984,13 +2031,6 @@
       "kind": "check",
       "file": "lean/PEqualNP/Outside/L_meta_39967.lean",
       "proof_commit": "b0de56d912306d5f2c12d0903ffbd2ded8bb6c0e"
-    },
-    {
-      "task": "L-meta-39337",
-      "checked_at": "2026-11-28T03:20:45.267+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_39337.lean",
-      "proof_commit": "60a5a66996dd6e285e1730a56f02026a6d703c5a"
     }
   ],
   "event_pages": [
@@ -2024,5 +2064,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T23:01:56+00:00"
+  "updated_at": "2026-11-29T23:03:01+00:00"
 }
