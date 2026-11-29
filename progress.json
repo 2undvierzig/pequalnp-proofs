@@ -26,6 +26,13 @@
   ],
   "events": [
     {
+      "id": 1352,
+      "task": "L-meta-19043",
+      "phase": "partial",
+      "detail": "witness",
+      "at": "2026-11-29T05:29:16.929+00:00"
+    },
+    {
       "id": 1351,
       "task": "L-meta-19043",
       "phase": "working",
@@ -2685,5 +2692,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T05:27:05+00:00"
+  "updated_at": "2026-11-29T05:29:23+00:00"
 }
