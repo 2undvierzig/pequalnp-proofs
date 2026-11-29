@@ -20,20 +20,12 @@
       "pull": 61832
     },
     {
-      "task": "L-meta-59255",
-      "pull": 63205
-    },
-    {
       "task": "L-meta-59251",
       "pull": 63247
     },
     {
       "task": "L-meta-59244",
       "pull": 63394
-    },
-    {
-      "task": "L-meta-59192",
-      "pull": 63455
     },
     {
       "task": "L-meta-59163",
@@ -66,10 +58,6 @@
     {
       "task": "L-meta-58970",
       "pull": 63603
-    },
-    {
-      "task": "L-meta-58955",
-      "pull": 63616
     },
     {
       "task": "L-meta-58912",
@@ -122,10 +110,6 @@
     {
       "task": "L-meta-58528",
       "pull": 63753
-    },
-    {
-      "task": "L-meta-58725",
-      "pull": 63755
     },
     {
       "task": "L-meta-58442",
@@ -214,9 +198,21 @@
     {
       "task": "L-meta-60857",
       "pull": 65120
+    },
+    {
+      "task": "L-meta-60874",
+      "pull": 65303
     }
   ],
   "events": [
+    {
+      "id": 1328,
+      "task": "L-meta-60874",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-29T00:59:41.053+00:00",
+      "pull": 65303
+    },
     {
       "id": 1327,
       "task": "L-meta-60874",
@@ -2693,5 +2689,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-29T00:59:22+00:00"
+  "updated_at": "2026-11-29T01:00:21+00:00"
 }
