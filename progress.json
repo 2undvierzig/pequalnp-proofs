@@ -50,6 +50,14 @@
   ],
   "events": [
     {
+      "id": 1761,
+      "task": "L-meta-8259",
+      "phase": "accepted",
+      "detail": "reduction",
+      "at": "2026-11-30T12:57:04.000+00:00",
+      "pull": 93381
+    },
+    {
       "id": 1760,
       "task": "L-meta-86981",
       "phase": "accepted",
@@ -2787,5 +2795,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-30T12:46:47+00:00"
+  "updated_at": "2026-11-30T12:57:33+00:00"
 }
