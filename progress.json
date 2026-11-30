@@ -230,6 +230,14 @@
   ],
   "events": [
     {
+      "id": 1703,
+      "task": "L-meta-85197",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T04:07:09.000+00:00",
+      "pull": 86229
+    },
+    {
       "id": 1702,
       "task": "L-meta-89497",
       "phase": "accepted",
@@ -2510,5 +2518,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-30T04:06:48+00:00"
+  "updated_at": "2026-11-30T04:07:40+00:00"
 }
