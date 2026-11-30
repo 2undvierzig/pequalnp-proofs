@@ -314,9 +314,57 @@
     {
       "task": "L-meta-92784",
       "pull": 89390
+    },
+    {
+      "task": "L-meta-92214",
+      "pull": 89570
+    },
+    {
+      "task": "L-meta-92949",
+      "pull": 89598
     }
   ],
   "events": [
+    {
+      "id": 1618,
+      "task": "L-meta-83147",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T00:47:34.000+00:00",
+      "pull": 83751
+    },
+    {
+      "id": 1617,
+      "task": "L-meta-92949",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-30T00:47:42.209+00:00",
+      "pull": 89598
+    },
+    {
+      "id": 1616,
+      "task": "L-meta-92214",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-30T00:47:20.089+00:00",
+      "pull": 89570
+    },
+    {
+      "id": 1615,
+      "task": "L-meta-92949",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-30T00:47:01.701+00:00",
+      "proof_commit": "14d83205074184ec80c5cd38084aca093b579516",
+      "file": "lean/PEqualNP/Outside/L_meta_92949.lean"
+    },
+    {
+      "id": 1614,
+      "task": "L-meta-92949",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-30T00:47:01.682+00:00"
+    },
     {
       "id": 1613,
       "task": "L-meta-82845",
@@ -455,6 +503,13 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-92949",
+      "checked_at": "2026-11-30T00:47:01.675+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_92949.lean",
+      "proof_commit": "14d83205074184ec80c5cd38084aca093b579516"
+    },
     {
       "task": "L-meta-92214",
       "checked_at": "2026-11-30T00:46:35.717+00:00",
@@ -1849,14 +1904,6 @@
       "file": "lean/PEqualNP/Outside/L_meta_53859.lean",
       "submission_blocked": "pr_open",
       "proof_commit": "f134aae8b139a4d3a7449f80bd003777e5a7ecee"
-    },
-    {
-      "task": "L-meta-53861",
-      "checked_at": "2026-11-28T18:32:45.766+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_53861.lean",
-      "submission_blocked": "pr_open",
-      "proof_commit": "66d0bf3314883a96e614c0d9f13b69c0e457b0c4"
     }
   ],
   "event_pages": [
@@ -1894,5 +1941,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-30T00:46:56+00:00"
+  "updated_at": "2026-11-30T00:47:58+00:00"
 }
