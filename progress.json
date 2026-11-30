@@ -362,9 +362,45 @@
     {
       "task": "L-meta-92823",
       "pull": 91038
+    },
+    {
+      "task": "L-meta-93278",
+      "pull": 91067
     }
   ],
   "events": [
+    {
+      "id": 1663,
+      "task": "L-meta-82579",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T01:14:59.000+00:00",
+      "pull": 84008
+    },
+    {
+      "id": 1662,
+      "task": "L-meta-93278",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-30T01:15:29.865+00:00",
+      "pull": 91067
+    },
+    {
+      "id": 1661,
+      "task": "L-meta-93278",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-30T01:15:13.040+00:00",
+      "proof_commit": "c825585719d43e2e05667e0e597659f86cebff4d",
+      "file": "lean/PEqualNP/Outside/L_meta_93278.lean"
+    },
+    {
+      "id": 1660,
+      "task": "L-meta-93278",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-30T01:15:13.013+00:00"
+    },
     {
       "id": 1659,
       "task": "L-meta-83175",
@@ -871,6 +907,13 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-93278",
+      "checked_at": "2026-11-30T01:15:13.001+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_93278.lean",
+      "proof_commit": "c825585719d43e2e05667e0e597659f86cebff4d"
+    },
     {
       "task": "L-meta-92823",
       "checked_at": "2026-11-30T01:13:28.639+00:00",
@@ -2263,13 +2306,6 @@
       "kind": "check",
       "file": "lean/PEqualNP/Outside/L_meta_57513.lean",
       "proof_commit": "256e07c5f3e19d3b939280a70b1a2de555d1b3b5"
-    },
-    {
-      "task": "L-meta-55625",
-      "checked_at": "2026-11-28T19:39:01.697+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_55625.lean",
-      "proof_commit": "2a982a1daa1c1f596e3a57e9a2c300dafb64304e"
     }
   ],
   "event_pages": [
@@ -2307,5 +2343,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-30T01:14:46+00:00"
+  "updated_at": "2026-11-30T01:15:50+00:00"
 }
