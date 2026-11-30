@@ -1,7 +1,7 @@
 {
   "project": "https://pequalnp.com",
-  "status": "working",
-  "task": "L-meta-59782",
+  "status": "idle",
+  "task": null,
   "pending": [
     {
       "task": "L-meta-60555",
@@ -9,6 +9,13 @@
     }
   ],
   "events": [
+    {
+      "id": 1768,
+      "task": "L-meta-59782",
+      "phase": "fault",
+      "detail": "run_error",
+      "at": "2026-11-30T16:47:01.970+00:00"
+    },
     {
       "id": 1767,
       "task": "L-meta-59782",
@@ -2797,5 +2804,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-30T16:39:08+00:00"
+  "updated_at": "2026-11-30T16:47:10+00:00"
 }
