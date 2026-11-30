@@ -258,9 +258,89 @@
     {
       "task": "L-meta-90893",
       "pull": 88638
+    },
+    {
+      "task": "L-meta-91594",
+      "pull": 88728
+    },
+    {
+      "task": "L-meta-91606",
+      "pull": 88754
     }
   ],
   "events": [
+    {
+      "id": 1571,
+      "task": "L-meta-82677",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T00:32:20.000+00:00",
+      "pull": 83555
+    },
+    {
+      "id": 1570,
+      "task": "L-meta-91606",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-30T00:32:13.599+00:00",
+      "pull": 88754
+    },
+    {
+      "id": 1569,
+      "task": "L-meta-91780",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-30T00:32:11.446+00:00",
+      "proof_commit": "a0b407eb438e1819629eaf1692036ba2aea737b4",
+      "file": "lean/PEqualNP/Outside/L_meta_91780.lean"
+    },
+    {
+      "id": 1568,
+      "task": "L-meta-91780",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-30T00:32:11.420+00:00"
+    },
+    {
+      "id": 1567,
+      "task": "L-meta-91594",
+      "phase": "submitted",
+      "detail": "full",
+      "at": "2026-11-30T00:31:50.750+00:00",
+      "pull": 88728
+    },
+    {
+      "id": 1566,
+      "task": "L-meta-91606",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-30T00:31:35.599+00:00",
+      "proof_commit": "85f61f4f469a45a7e3b769a0b7c57cef709d3f4f",
+      "file": "lean/PEqualNP/Outside/L_meta_91606.lean"
+    },
+    {
+      "id": 1565,
+      "task": "L-meta-91606",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-30T00:31:35.587+00:00"
+    },
+    {
+      "id": 1564,
+      "task": "L-meta-91594",
+      "phase": "verified",
+      "detail": "full",
+      "at": "2026-11-30T00:31:32.646+00:00",
+      "proof_commit": "1bbc53ddf5bd7a3272ab5b8f394076f51eec5f5c",
+      "file": "lean/PEqualNP/Outside/L_meta_91594.lean"
+    },
+    {
+      "id": 1563,
+      "task": "L-meta-91594",
+      "phase": "checking",
+      "detail": "full",
+      "at": "2026-11-30T00:31:32.633+00:00"
+    },
     {
       "id": 1562,
       "task": "L-meta-90893",
@@ -1590,6 +1670,27 @@
     }
   ],
   "local_checks": [
+    {
+      "task": "L-meta-91780",
+      "checked_at": "2026-11-30T00:32:11.417+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_91780.lean",
+      "proof_commit": "a0b407eb438e1819629eaf1692036ba2aea737b4"
+    },
+    {
+      "task": "L-meta-91606",
+      "checked_at": "2026-11-30T00:31:35.580+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_91606.lean",
+      "proof_commit": "85f61f4f469a45a7e3b769a0b7c57cef709d3f4f"
+    },
+    {
+      "task": "L-meta-91594",
+      "checked_at": "2026-11-30T00:31:32.627+00:00",
+      "kind": "check",
+      "file": "lean/PEqualNP/Outside/L_meta_91594.lean",
+      "proof_commit": "1bbc53ddf5bd7a3272ab5b8f394076f51eec5f5c"
+    },
     {
       "task": "L-meta-90893",
       "checked_at": "2026-11-30T00:29:59.342+00:00",
@@ -2973,27 +3074,6 @@
       "kind": "check",
       "file": "lean/PEqualNP/Outside/L_meta_49075.lean",
       "proof_commit": "80f707b9b56c13cca4bf766658e5de9e2ee571c3"
-    },
-    {
-      "task": "L-meta-47757",
-      "checked_at": "2026-11-28T07:13:34.755+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_47757.lean",
-      "proof_commit": "09af31e67d3f6e30c2cfbac11a21f7d3a4dbf83b"
-    },
-    {
-      "task": "L-meta-45598",
-      "checked_at": "2026-11-28T07:09:06.484+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_45598.lean",
-      "proof_commit": "8ed1970c38c40cddd7fb26bffec8d454f178a44b"
-    },
-    {
-      "task": "L-meta-47407",
-      "checked_at": "2026-11-28T07:07:46.940+00:00",
-      "kind": "check",
-      "file": "lean/PEqualNP/Outside/L_meta_47407.lean",
-      "proof_commit": "c924af2b3f97365a814cbbfdcf6b6ce91ae4d87d"
     }
   ],
   "event_pages": [
@@ -3027,5 +3107,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-30T00:31:28+00:00"
+  "updated_at": "2026-11-30T00:32:55+00:00"
 }
