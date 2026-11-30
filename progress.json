@@ -8,16 +8,8 @@
       "pull": 64791
     },
     {
-      "task": "L-meta-86993",
-      "pull": 85648
-    },
-    {
       "task": "L-meta-88045",
       "pull": 85733
-    },
-    {
-      "task": "L-meta-86317",
-      "pull": 85764
     },
     {
       "task": "L-meta-85875",
@@ -82,10 +74,6 @@
     {
       "task": "L-meta-86703",
       "pull": 87193
-    },
-    {
-      "task": "L-meta-88679",
-      "pull": 87196
     },
     {
       "task": "L-meta-88983",
@@ -265,6 +253,38 @@
     }
   ],
   "events": [
+    {
+      "id": 1699,
+      "task": "L-meta-88679",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T03:47:42.000+00:00",
+      "pull": 87196
+    },
+    {
+      "id": 1698,
+      "task": "L-meta-87419",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T03:51:12.000+00:00",
+      "pull": 86039
+    },
+    {
+      "id": 1697,
+      "task": "L-meta-86557",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T03:50:47.000+00:00",
+      "pull": 86008
+    },
+    {
+      "id": 1696,
+      "task": "L-meta-87453",
+      "phase": "accepted",
+      "detail": "full",
+      "at": "2026-11-30T03:49:32.000+00:00",
+      "pull": 85964
+    },
     {
       "id": 1695,
       "task": "L-meta-86197",
@@ -2490,5 +2510,5 @@
     }
   ],
   "ready_at": null,
-  "updated_at": "2026-11-30T03:47:43+00:00"
+  "updated_at": "2026-11-30T03:53:14+00:00"
 }
